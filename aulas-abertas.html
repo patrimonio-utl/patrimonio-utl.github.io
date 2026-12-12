@@ -15,7 +15,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="assets/site.css" rel="stylesheet"/>
 <style>
-.open-classes-intro{max-width:850px;margin:0 auto;color:var(--muted);font-size:1.05rem}
+.catalog-hero#inicio{background-position:center;background-size:cover;background-repeat:no-repeat}
+.catalog-hero#inicio::after{inset:0;width:auto;height:auto;border:0;border-radius:0;background:linear-gradient(90deg,rgba(0,0,0,.74),rgba(0,0,0,.42))}
+.catalog-hero .open-classes-intro{max-width:850px;margin:16px 0 0;color:var(--white);font-size:1.05rem;line-height:1.6}
 .open-classes-grid{display:flex;flex-direction:column;gap:20px}
 .open-class-card{background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow);padding:22px 26px;display:grid;grid-template-columns:minmax(0,1fr) 168px;align-items:start;gap:24px}
 .open-class-details{min-width:0;display:flex;flex-direction:column;gap:12px}
@@ -61,7 +63,7 @@
 </div>
 </header>
 <main class="catalog-main" id="conteudo">
-<section class="catalog-hero">
+<section class="catalog-hero" id="inicio">
 <div class="container">
 <a class="back-link" href="index.html#inicio">← Voltar à página de entrada</a>
 <p class="eyebrow">Património Cultural</p>
