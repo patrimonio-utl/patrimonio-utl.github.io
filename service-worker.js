@@ -1,5 +1,6 @@
-const CACHE_NAME = 'patrimonio-cultural-v24';
+const CACHE_NAME = 'patrimonio-cultural-v25';
 const APP_SHELL = [
+  "./aulas-abertas.html", "./assets/aulas-abertas.css", "./assets/aulas-abertas.js", "./assets/aulas-abertas/pedro-proenca-cunha-2027.jpg",
   "./", "./index.html", "./legislacao.html", "./documentos-tecnicos.html",
   "./cartas-patrimoniais.html", "./bibliografia.html", "./multimedia.html", "./ligacoes.html",
   "./manifest.webmanifest", "./offline.html", "./assets/icon-192.png",
