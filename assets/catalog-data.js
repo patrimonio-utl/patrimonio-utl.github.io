@@ -2375,6 +2375,10 @@ window.PATRIMONIO_CATALOG = {
         {
           "title": "Portal Português de Arquivos",
           "externalUrl": "https://portal.arquivos.pt/"
+        },
+        {
+          "title": "Comércio com História",
+          "externalUrl": "https://www.comerciocomhistoria.gov.pt/"
         }
       ]
     }
