@@ -8,6 +8,12 @@ const params = new URLSearchParams(window.location.search);
 const originFilter = catalogKey === "cartas-patrimoniais" ? params.get("origem") : null;
 
 function filteredCategories() {
+  // Os vídeos exibidos são registados por ordem de adição; mostrar os últimos primeiro.
+  if (catalogKey === "multimedia") {
+    return allCategories.map(category => category.id === "exibidos"
+      ? { ...category, items: [...category.items].reverse() }
+      : category);
+  }
   if (!originFilter) return allCategories;
   return allCategories
     .map(category => ({ ...category, items: category.items.filter(item => item.origin === originFilter) }))
