@@ -2737,7 +2737,7 @@ window.PATRIMONIO_CATALOG = {
     {
       "number": 8,
       "date": "15/12/2026",
-      "title": "Lojas com História",
+      "title": "LOJAS COM HISTÓRIA: PATRIMÓNIO COMERCIAL DE COIMBRA",
       "viewUrl": "https://drive.google.com/file/d/1u7m1faq5rexjVNneFHUc-I2PXkemtpoP/view?usp=drivesdk",
       "downloadUrl": "https://drive.google.com/uc?export=download&id=1u7m1faq5rexjVNneFHUc-I2PXkemtpoP",
       "status": "disponivel",
