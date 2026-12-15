@@ -1912,6 +1912,18 @@ window.PATRIMONIO_CATALOG = {
           "iconLabel": "VÍDEO",
           "addedAt": "2026-11-17",
           "updateBatch": "2026-11-17-01"
+        },
+        {
+          "title": "Ourivesaria Costa — Reportagem da TVI",
+          "description": "Reportagem de 12 de dezembro de 2026 sobre o encerramento anunciado da Ourivesaria Costa, após 90 anos de atividade. Duração: 2 min 47 s.",
+          "viewUrl": "https://drive.google.com/file/d/1a26tNlLRP5-thiDGa5QbKGZDOI9EK9OX/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1a26tNlLRP5-thiDGa5QbKGZDOI9EK9OX",
+          "viewLabel": "Ver vídeo",
+          "downloadLabel": "Transferir vídeo",
+          "recordId": "ourivesaria-costa-reportagem-da-tvi",
+          "iconLabel": "VÍDEO",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
         }
       ]
     },
@@ -2234,18 +2246,6 @@ window.PATRIMONIO_CATALOG = {
           "iconLabel": "VÍDEO",
           "addedAt": "2026-11-09",
           "updateBatch": "2026-11-09-02"
-        },
-        {
-          "title": "Ourivesaria Costa — Reportagem da TVI",
-          "description": "Reportagem de 12 de dezembro de 2026 sobre o encerramento anunciado da Ourivesaria Costa, após 90 anos de atividade. Duração: 2 min 47 s.",
-          "viewUrl": "https://drive.google.com/file/d/1a26tNlLRP5-thiDGa5QbKGZDOI9EK9OX/view?usp=drivesdk",
-          "downloadUrl": "https://drive.google.com/uc?export=download&id=1a26tNlLRP5-thiDGa5QbKGZDOI9EK9OX",
-          "viewLabel": "Ver vídeo",
-          "downloadLabel": "Transferir vídeo",
-          "recordId": "ourivesaria-costa-reportagem-da-tvi",
-          "iconLabel": "VÍDEO",
-          "addedAt": "2026-12-15",
-          "updateBatch": "2026-12-15-01"
         }
       ]
     },
