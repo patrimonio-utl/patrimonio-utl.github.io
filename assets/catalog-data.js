@@ -584,13 +584,6 @@ window.PATRIMONIO_CATALOG = {
           "recordId": "decreto-n-º-49-79-de-6-de-junho"
         },
         {
-          "title": "Decreto-Lei n.º 140/99, de 24 de abril",
-          "description": "Transpõe as Diretivas Aves e Habitats e estabelece as regras de proteção dos habitats naturais, da fauna e da flora no âmbito da Rede Natura 2000.",
-          "viewUrl": "https://drive.google.com/file/d/141BRLXdgCQUnk3WuEwAdg994m7Y6ljZO/view?usp=drive_link",
-          "downloadUrl": "https://drive.google.com/uc?export=download&id=141BRLXdgCQUnk3WuEwAdg994m7Y6ljZO",
-          "recordId": "decreto-lei-n-º-140-99-de-24-de-abril"
-        },
-        {
           "title": "Decreto-Lei n.º 142/2008, de 24 de julho, na redação atual",
           "description": "Estabelece o Regime Jurídico da Conservação da Natureza e da Biodiversidade e organiza o Sistema Nacional de Áreas Classificadas.",
           "viewUrl": "https://drive.google.com/file/d/16xG9GeLrMVx2JLzRhtgSKLy9mZYi5Hou/view?usp=drive_link",
