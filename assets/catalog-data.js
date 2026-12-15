@@ -94,6 +94,15 @@ window.PATRIMONIO_CATALOG = {
           "viewUrl": "https://drive.google.com/file/d/14bK_rJ6a1XIm2uzENzscARIRbIi-unK_/view?usp=drive_link",
           "downloadUrl": "https://drive.google.com/uc?export=download&id=14bK_rJ6a1XIm2uzENzscARIRbIi-unK_",
           "recordId": "decreto-lei-n-º-42-2021-de-7-de-junho"
+        },
+        {
+          "title": "Lei n.º 42/2017, de 14 de junho",
+          "description": "Regime jurídico de reconhecimento e proteção de estabelecimentos e entidades de interesse histórico e cultural ou social local. Versão consolidada.",
+          "viewUrl": "https://drive.google.com/file/d/1anygTvs5SMvRaUkZGCfGc7l71OPx4VpM/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1anygTvs5SMvRaUkZGCfGc7l71OPx4VpM",
+          "recordId": "lei-n-º-42-2017-de-14-de-junho",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
         }
       ]
     },
@@ -218,6 +227,24 @@ window.PATRIMONIO_CATALOG = {
           "viewUrl": "https://drive.google.com/file/d/1cGrUDD8Y65NcgzIfwVZ821Ho67e_RKTf/view?usp=drive_link",
           "downloadUrl": "https://drive.google.com/uc?export=download&id=1cGrUDD8Y65NcgzIfwVZ821Ho67e_RKTf",
           "recordId": "resolucao-do-conselho-de-ministros-n-º-45-2015-de-7-de-julho"
+        },
+        {
+          "title": "Decreto de 16 de junho de 1910",
+          "description": "Classificação de monumentos nacionais, incluindo o Mosteiro de Santa Cruz de Coimbra. Diário do Governo n.º 136, de 23 de junho de 1910.",
+          "viewUrl": "https://drive.google.com/file/d/1mxhusZK4_YE87t6fRP-w0zd5zFMEiZ3T/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1mxhusZK4_YE87t6fRP-w0zd5zFMEiZ3T",
+          "recordId": "decreto-de-16-de-junho-de-1910",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Decreto n.º 7733",
+          "description": "Classificação da Igreja de São João das Donas, atual Café Santa Cruz, como Monumento Nacional. Diário do Governo n.º 206, de 11 de outubro de 1921.",
+          "viewUrl": "https://drive.google.com/file/d/1TH8vYlrPyPNfD_BZxz0iePCmdZCwKSo4/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1TH8vYlrPyPNfD_BZxz0iePCmdZCwKSo4",
+          "recordId": "decreto-n-º-7733",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
         }
       ]
     },
@@ -674,6 +701,123 @@ window.PATRIMONIO_CATALOG = {
           "viewUrl": "https://drive.google.com/file/d/1HNeLLBW7msQ6M0Q_8inpcXlzm5dajg2G/view?usp=drive_link",
           "downloadUrl": "https://drive.google.com/uc?export=download&id=1HNeLLBW7msQ6M0Q_8inpcXlzm5dajg2G",
           "recordId": "procedimento-de-candidatura-a-credenciacao-de-museus-na-rpm"
+        },
+        {
+          "title": "Edital n.º 5/2020 — Casa da Sorte",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Casa da Sorte como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1xwldcqZCLT1MyCg9vHq650-PAIKUsgpY/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1xwldcqZCLT1MyCg9vHq650-PAIKUsgpY",
+          "recordId": "edital-n-º-5-2020-casa-da-sorte",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 44/2020 — Livraria Bertrand",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Livraria Bertrand como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1X8nprHs-WmfoB51nM5E7rucQFKw-9qCJ/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1X8nprHs-WmfoB51nM5E7rucQFKw-9qCJ",
+          "recordId": "edital-n-º-44-2020-livraria-bertrand",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 79/2021 — O Moelas",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de O Moelas como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/13vV7_ON1p13ok6aGBZBPI8CimxFu-Mc-/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=13vV7_ON1p13ok6aGBZBPI8CimxFu-Mc-",
+          "recordId": "edital-n-º-79-2021-o-moelas",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 110/2021 — Taberna Cova Funda e Restaurante Espanhol",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Taberna Cova Funda e Restaurante Espanhol como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1XmKT2kntqlROhFIcM92pBHDjvV5C2zqi/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1XmKT2kntqlROhFIcM92pBHDjvV5C2zqi",
+          "recordId": "edital-n-º-110-2021-taberna-cova-funda-e-restaurante-espanhol",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 111/2021 — Taberna Toca do Gato",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Taberna Toca do Gato como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1rD68La2bM5j_Dbv4VOoLUf8eygrwwn5t/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1rD68La2bM5j_Dbv4VOoLUf8eygrwwn5t",
+          "recordId": "edital-n-º-111-2021-taberna-toca-do-gato",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 155/2021 — Loja das Meias",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Loja das Meias como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1xXDKLh1Y4mqLYphP7cwhWMOnNxFpLDCl/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1xXDKLh1Y4mqLYphP7cwhWMOnNxFpLDCl",
+          "recordId": "edital-n-º-155-2021-loja-das-meias",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 68/2022 — Café Santa Cruz",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Café Santa Cruz como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1UTA8CVrTIuVfb8sqVAVzWYaq9rVXzKDD/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1UTA8CVrTIuVfb8sqVAVzWYaq9rVXzKDD",
+          "recordId": "edital-n-º-68-2022-cafe-santa-cruz",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 122/2022 — Diligência Bar",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Diligência Bar como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/10tsYPuIWgGmNmUVsI0BfXXAleLXEAdZP/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=10tsYPuIWgGmNmUVsI0BfXXAleLXEAdZP",
+          "recordId": "edital-n-º-122-2022-diligencia-bar",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 139/2022 — Ourivesaria Costa",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Ourivesaria Costa como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1P4eC0Z0yFOvtuBtKSCpoCF_dtqpB3tH_/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1P4eC0Z0yFOvtuBtKSCpoCF_dtqpB3tH_",
+          "recordId": "edital-n-º-139-2022-ourivesaria-costa",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 17/2024 — Café Nicola",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Café Nicola como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/13lfs9G_KkH54a1IIEFlCoDsWPUKrx4s4/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=13lfs9G_KkH54a1IIEFlCoDsWPUKrx4s4",
+          "recordId": "edital-n-º-17-2024-cafe-nicola",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 83/2024 — Café Oásis",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Café Oásis como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1Hmbhh5VCoiq59St-0sxxO1DuF4hnRD2k/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Hmbhh5VCoiq59St-0sxxO1DuF4hnRD2k",
+          "recordId": "edital-n-º-83-2024-cafe-oasis",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 264/2024 — Sapataria Antoine",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Sapataria Antoine como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/11QH25ciU35DAN35gyvoTL7r-XTZzJf98/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=11QH25ciU35DAN35gyvoTL7r-XTZzJf98",
+          "recordId": "edital-n-º-264-2024-sapataria-antoine",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Edital n.º 61/2025 — Fernandes Oculista",
+          "description": "Edital da Câmara Municipal de Coimbra relativo ao procedimento de reconhecimento de Fernandes Oculista como estabelecimento de interesse histórico e cultural ou social local, ao abrigo da Lei n.º 42/2017.",
+          "viewUrl": "https://drive.google.com/file/d/1l0cm8dXuQ5qRwonKzSCAzUN0zAYApoW3/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1l0cm8dXuQ5qRwonKzSCAzUN0zAYApoW3",
+          "recordId": "edital-n-º-61-2025-fernandes-oculista",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
         }
       ]
     }
@@ -2090,6 +2234,18 @@ window.PATRIMONIO_CATALOG = {
           "iconLabel": "VÍDEO",
           "addedAt": "2026-11-09",
           "updateBatch": "2026-11-09-02"
+        },
+        {
+          "title": "Ourivesaria Costa — Reportagem da TVI",
+          "description": "Reportagem de 12 de dezembro de 2026 sobre o encerramento anunciado da Ourivesaria Costa, após 90 anos de atividade. Duração: 2 min 47 s.",
+          "viewUrl": "https://drive.google.com/file/d/1a26tNlLRP5-thiDGa5QbKGZDOI9EK9OX/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1a26tNlLRP5-thiDGa5QbKGZDOI9EK9OX",
+          "viewLabel": "Ver vídeo",
+          "downloadLabel": "Transferir vídeo",
+          "recordId": "ourivesaria-costa-reportagem-da-tvi",
+          "iconLabel": "VÍDEO",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
         }
       ]
     },
