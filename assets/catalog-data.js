@@ -811,6 +811,15 @@ window.PATRIMONIO_CATALOG = {
           "recordId": "edital-n-º-61-2025-fernandes-oculista",
           "addedAt": "2026-12-15",
           "updateBatch": "2026-12-15-01"
+        },
+        {
+          "title": "Formulário de candidatura ao reconhecimento de estabelecimentos e entidades de interesse histórico, cultural ou social local",
+          "description": "Formulário oficial da Câmara Municipal de Coimbra para instrução das candidaturas ao reconhecimento de estabelecimentos e entidades de interesse histórico, cultural ou social local (MOD054-E).",
+          "viewUrl": "https://drive.google.com/file/d/10Acs1POU_n74CSRqyZdnfxsrPx8mxbj3/view?usp=drivesdk",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=10Acs1POU_n74CSRqyZdnfxsrPx8mxbj3",
+          "recordId": "formulario-candidatura-reconhecimento-comercio-com-historia-coimbra",
+          "addedAt": "2026-12-15",
+          "updateBatch": "2026-12-15-01"
         }
       ]
     }
